@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://retroplayer.sistemakumo.com.br/sitemap.xml
